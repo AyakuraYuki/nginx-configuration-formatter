@@ -6,6 +6,7 @@ TL;DR, you can use the shortcut `⌘ Cmd + ⌥ Option + L` (`Ctrl + Alt + L`) to
 + Support value alignment within block
 + Support value alignment across blocks
 + Support special alignment for `log_format` and `rewrite` directives
++ Support structure tree view model
 
 
 ## 1.1.1

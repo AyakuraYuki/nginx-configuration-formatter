@@ -36,15 +36,18 @@
     <resource-bundle>messages.I18NMessageBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <fileType name="Nginx" language="Nginx" extensions="conf;nginx" implementationClass="cc.ayakurayuki.lang.NginxFileType"/>
+        <fileType name="Nginx" language="Nginx" extensions="conf;nginx" order="first" fileNames="nginx.conf" implementationClass="cc.ayakurayuki.lang.NginxFileType"/>
         <notificationGroup id="NginxConfigurationFormatter" displayType="BALLOON" key="notification.group.nginx.configuration.formatter"/>
         <langCodeStyleSettingsProvider implementation="cc.ayakurayuki.formatter.psi.NginxLanguageCodeStyleSettingsProvider"/>
+        <errorHandler implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
     </extensions>
+
     <extensions defaultExtensionNs="com.intellij.lang">
         <commenter language="Nginx" implementationClass="cc.ayakurayuki.lang.NginxCommenter"/>
-        <formatter language="Nginx" implementationClass="cc.ayakurayuki.formatter.psi.NginxFormattingModelBuilder"/>
         <foldingBuilder language="Nginx" implementationClass="cc.ayakurayuki.folding.NginxFoldingBuilder"/>
+        <formatter language="Nginx" implementationClass="cc.ayakurayuki.formatter.psi.NginxFormattingModelBuilder"/>
         <parserDefinition language="Nginx" implementationClass="cc.ayakurayuki.syntax.NginxParserDefinition"/>
+        <psiStructureViewFactory language="Nginx" implementationClass="cc.ayakurayuki.structure.NginxStructureViewFactory"/>
         <syntaxHighlighterFactory language="Nginx" implementationClass="cc.ayakurayuki.syntax.NginxSyntaxHighlighterFactory"/>
     </extensions>
 
