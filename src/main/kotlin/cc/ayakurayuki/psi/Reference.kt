@@ -25,10 +25,10 @@ interface ReferenceElement : NamedElement {
 
 class Reference(element: ReferenceElement) : PsiReferenceBase<ReferenceElement>(element, null, false) {
     override fun resolve(): PsiElement? {
-        return resolveFile(element.ref)
+        return resolveToFile(element.ref)
     }
 
-    private fun resolveFile(ref: String): PsiElement? {
+    private fun resolveToFile(ref: String): PsiElement? {
         if (ref.isEmpty()) return null
 
         if (ref.startsWith("http://") || ref.startsWith("https://")) {
@@ -55,17 +55,20 @@ class Reference(element: ReferenceElement) : PsiReferenceBase<ReferenceElement>(
 fun resolveFile(filepath: String, base: VirtualFile): VirtualFile? {
     val target = File(filepath)
 
+    // First try absolute path
     if (target.isAbsolute) {
         return base.fileSystem.findFileByPath(filepath)
     }
 
+    // Try relative to current file
     base.findFileByRelativePath(filepath)?.let { return it }
 
+    // Try relative to nginx root directory (parent directories until we find nginx.conf)
     var currentDir = base
     while (currentDir.parent != null) {
         currentDir = currentDir.parent
         if (currentDir.findChild("nginx.conf") != null) {
-            // found nginx root directory, try to resolve relative to it
+            // Found nginx root directory, try to resolve relative to it
             currentDir.findFileByRelativePath(filepath)?.let { return it }
             break
         }

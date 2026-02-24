@@ -26,7 +26,7 @@ class NginxBlock(
 ) : AbstractBlock(node, wrap, alignment) {
 
     companion object {
-        private val SPECIAL_ALIGN_DIRECTIVES = setOf("log_format", "map", "geo")
+        private val SPECIAL_ALIGN_DIRECTIVES = setOf("log_format", "rewrite")
         private val NO_ALIGN_DIRECTIVES = setOf("upstream", "location")
 
         private val DIRECTIVE_TYPES = setOf(

@@ -1,11 +1,11 @@
 ## 1.2.0
 
-TL;DR, you can use the shortcut `Ctrl + Alt + L` (`⌘ Cmd + ⌥ Option + L`) to reformat Nginx Configuration File.
+TL;DR, you can use the shortcut `⌘ Cmd + ⌥ Option + L` (`Ctrl + Alt + L`) to reformat Nginx Configuration File.
 
 + Support `Code > Reformat code` based on PSI Formatting Model
 + Support value alignment within block
 + Support value alignment across blocks
-+ Support special alignment in `log_format` directive
++ Support special alignment for `log_format` and `rewrite` directives
 
 
 ## 1.1.1

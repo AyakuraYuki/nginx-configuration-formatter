@@ -1,39 +1,37 @@
 // This is a generated file. Not intended for manual editing.
 package cc.ayakurayuki.psi.impl;
 
-import cc.ayakurayuki.psi.MapBlockContent;
-import cc.ayakurayuki.psi.MapBlockStmt;
-import cc.ayakurayuki.psi.Visitor;
-import com.intellij.extapi.psi.ASTWrapperPsiElement;
+import java.util.List;
+import org.jetbrains.annotations.*;
 import com.intellij.lang.ASTNode;
+import com.intellij.psi.PsiElement;
 import com.intellij.psi.PsiElementVisitor;
 import com.intellij.psi.util.PsiTreeUtil;
-import java.util.List;
-import org.jetbrains.annotations.NotNull;
+import static cc.ayakurayuki.psi.Types.*;
+import cc.ayakurayuki.psi.NginxCompositeElementBase;
+import cc.ayakurayuki.psi.*;
 
-public class MapBlockStmtImpl extends ASTWrapperPsiElement implements MapBlockStmt {
+public class MapBlockStmtImpl extends NginxCompositeElementBase implements MapBlockStmt {
 
-    public MapBlockStmtImpl(@NotNull ASTNode node) {
-        super(node);
-    }
+  public MapBlockStmtImpl(@NotNull ASTNode node) {
+    super(node);
+  }
 
-    public void accept(@NotNull Visitor visitor) {
-        visitor.visitMapBlockStmt(this);
-    }
+  @Override
+  public void accept(@NotNull Visitor visitor) {
+    visitor.visitMapBlockStmt(this);
+  }
 
-    @Override
-    public void accept(@NotNull PsiElementVisitor visitor) {
-        if (visitor instanceof Visitor) {
-            accept((Visitor) visitor);
-        } else {
-            super.accept(visitor);
-        }
-    }
+  @Override
+  public void accept(@NotNull PsiElementVisitor visitor) {
+    if (visitor instanceof Visitor) accept((Visitor)visitor);
+    else super.accept(visitor);
+  }
 
-    @Override
-    @NotNull
-    public List<MapBlockContent> getMapBlockContentList() {
-        return PsiTreeUtil.getChildrenOfTypeAsList(this, MapBlockContent.class);
-    }
+  @Override
+  @NotNull
+  public List<MapBlockContent> getMapBlockContentList() {
+    return PsiTreeUtil.getChildrenOfTypeAsList(this, MapBlockContent.class);
+  }
 
 }

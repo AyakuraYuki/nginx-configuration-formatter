@@ -5,13 +5,29 @@
     <vendor url="https://github.com/AyakuraYuki" email="YukiAyakura@outlook.com">AyakuraYuki</vendor>
 
     <description><![CDATA[
-    <p>Format Nginx configuration files with proper indentation and structure.</p>
-    <p>Shortcuts:</p>
+    <p>A plugin for reformatting Nginx configuration file for IntelliJ-based IDEs.</p>
+    <p></p>
+    <p>Features:</p>
     <ul>
-    <li>Ctrl + Alt + Shift + N</li>
-    <li>command + option + shift + N (for macOS)</li>
+    <li>Reformat Nginx configuration file</li>
+    <li>Nginx configuration file syntax highlight</li>
+    <li>Folding blocks and lua blocks</li>
+    <li>Line comment</li>
     </ul>
-    <p>The reformatter is ported from vasilevich/nginxbeautifier, and I made some improvements on it.</p>
+    <p></p>
+    <p>Shortcuts (IDE Reformat code):</p>
+    <ul>
+    <li>macOS: ⌘ Cmd + ⌥ Option + L</li>
+    <li>Windows: Ctrl + Alt + L</li>
+    </ul>
+    <p></p>
+    <p>Shortcuts (classic: based on nginxbeautifier):</p>
+    <ul>
+    <li>macOS: ⌘ Cmd + ⌥ Option + ⇧ Shift + N</li>
+    <li>Windows: Ctrl + Alt + Shift + N</li>
+    </ul>
+    <p></p>
+    <p>For more details, see the <a href="https://github.com/AyakuraYuki/nginx-configuration-formatter">repository</a>.</p>
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>

@@ -1,48 +1,31 @@
 // This is a generated file. Not intended for manual editing.
 package cc.ayakurayuki.psi.impl;
 
-import cc.ayakurayuki.psi.LuaCodeStmt;
-import cc.ayakurayuki.psi.Visitor;
-import com.intellij.extapi.psi.ASTWrapperPsiElement;
+import java.util.List;
+import org.jetbrains.annotations.*;
 import com.intellij.lang.ASTNode;
-import com.intellij.psi.LiteralTextEscaper;
+import com.intellij.psi.PsiElement;
 import com.intellij.psi.PsiElementVisitor;
-import com.intellij.psi.PsiLanguageInjectionHost;
-import org.jetbrains.annotations.NotNull;
+import com.intellij.psi.util.PsiTreeUtil;
+import static cc.ayakurayuki.psi.Types.*;
+import cc.ayakurayuki.psi.LuaCodeStmtElement;
+import cc.ayakurayuki.psi.*;
 
-public class LuaCodeStmtImpl extends ASTWrapperPsiElement implements LuaCodeStmt {
+public class LuaCodeStmtImpl extends LuaCodeStmtElement implements LuaCodeStmt {
 
-    public LuaCodeStmtImpl(@NotNull ASTNode node) {
-        super(node);
-    }
+  public LuaCodeStmtImpl(@NotNull ASTNode node) {
+    super(node);
+  }
 
-    public void accept(@NotNull Visitor visitor) {
-        visitor.visitLuaCodeStmt(this);
-    }
+  @Override
+  public void accept(@NotNull Visitor visitor) {
+    visitor.visitLuaCodeStmt(this);
+  }
 
-    @Override
-    public void accept(@NotNull PsiElementVisitor visitor) {
-        if (visitor instanceof Visitor) {
-            accept((Visitor) visitor);
-        } else {
-            super.accept(visitor);
-        }
-    }
-
-    @Override
-    public boolean isValidHost() {
-        return true;
-    }
-
-    @Override
-    public PsiLanguageInjectionHost updateText(@NotNull String text) {
-        return this;
-    }
-
-    @Override
-    public @NotNull
-    LiteralTextEscaper<? extends PsiLanguageInjectionHost> createLiteralTextEscaper() {
-        return LiteralTextEscaper.createSimple(this);
-    }
+  @Override
+  public void accept(@NotNull PsiElementVisitor visitor) {
+    if (visitor instanceof Visitor) accept((Visitor)visitor);
+    else super.accept(visitor);
+  }
 
 }
