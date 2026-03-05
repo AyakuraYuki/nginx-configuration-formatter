@@ -15,16 +15,16 @@
     <li>Line comment</li>
     </ul>
     <p></p>
-    <p>Shortcuts (IDE Reformat code):</p>
-    <ul>
-    <li>macOS: ⌘ Cmd + ⌥ Option + L</li>
-    <li>Windows: Ctrl + Alt + L</li>
-    </ul>
-    <p></p>
-    <p>Shortcuts (classic: based on nginxbeautifier):</p>
+    <p>Shortcuts (based on nginxbeautifier):</p>
     <ul>
     <li>macOS: ⌘ Cmd + ⌥ Option + ⇧ Shift + N</li>
     <li>Windows: Ctrl + Alt + Shift + N</li>
+    </ul>
+    <p></p>
+    <p>Shortcuts (IDE Reformat code, another implementation):</p>
+    <ul>
+    <li>macOS: ⌘ Cmd + ⌥ Option + L</li>
+    <li>Windows: Ctrl + Alt + L</li>
     </ul>
     <p></p>
     <p>For more details, see the <a href="https://github.com/AyakuraYuki/nginx-configuration-formatter">repository</a>.</p>
